@@ -6,3 +6,4 @@ dex/
 *.jks
 *.apk
 local.properties
+*.idsig
