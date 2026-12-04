@@ -31,6 +31,10 @@ src/com/rezzig/videosplitter/
 test/                     small Java tests (TestSplit, TestZip, TestMerge)
 ```
 
+## Download
+
+Go to the **Releases** page of this repository and download `RezzigVideoSplitter.apk` (Android 10 or newer). Allow "install unknown apps" for your browser or file manager when Android asks. This is a **beta**: it was built and checked on Linux (split, zip, 7-Zip extraction, APK packaging) but not tested on a real phone yet. The APK is built by GitHub Actions (`.github/workflows/release.yml`) from the source in this repository and signed with a throwaway key generated during the build, so each release has a different signature: uninstall the old version before installing a newer one.
+
 ## Build (command line)
 
 ```bash
@@ -48,7 +52,9 @@ $BT/zipalign -f 4 build/unsigned.apk build/aligned.apk
 $BT/apksigner sign --ks your.keystore --out RezzigVideoSplitter.apk build/aligned.apk
 ```
 
-You must create your own signing key. No keys are included in this repository.
+Or just run `scripts/build.sh` (generates a throwaway key if you give none).
+
+No signing keys are included in this repository.
 
 ## Contact
 
