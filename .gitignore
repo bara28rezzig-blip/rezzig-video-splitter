@@ -1,1 +1,8 @@
-
+build/
+gen/
+classes/
+dex/
+*.keystore
+*.jks
+*.apk
+local.properties
